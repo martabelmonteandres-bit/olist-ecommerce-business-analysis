@@ -1,53 +1,73 @@
 # Olist: Beyond the Sale
-### The delivery experience behind customer satisfaction
+### How delivery times affect the customer experience
 
-**Data Analyst Portfolio Project · E-commerce · 2016–2018**
+**Personal Data Analyst Portfolio Project · E-commerce · 2016–2018**
 
-[**Explore the Interactive Dashboard →**](https://martabelmonteandres-bit.github.io/olist-ecommerce-business-analysis/)
+[**Explore the Interactive Dashboard →**](https://martabelmonteandres-bit.github.io/olist-ecommerce-business-analysis/dashboard/)
 
 ## 1. Introduction
 
-This project was developed as part of my Data Analyst portfolio to demonstrate my skills in data exploration, cleaning, analysis, SQL querying and data visualisation.
+I created this project to put into practice what I have been learning about data analysis and to show the skills I can use in a real project.
 
-Using Olist's public e-commerce dataset, I investigate whether delivery delays are associated with lower customer satisfaction and identify potential opportunities for business improvement.
+I worked with public data from Olist, a Brazilian e-commerce platform, to explore how orders, deliveries and customer reviews are connected.
+
+The main question I wanted to answer was: **Do late deliveries lead to lower customer ratings?**
+
+To find out, I explored and cleaned the data, used Python and SQL to analyse it, created charts and built an interactive dashboard to share the results.
 
 ## 2. Project objectives
 
-- Analyse delivery performance and late delivery rates.
-- Explore the relationship between delivery delays and customer reviews.
-- Identify monthly trends and regional differences.
-- Present key findings through an interactive dashboard.
-- Develop data-driven business recommendations.
+The main goals of this project were:
+
+- Find out how many orders arrived late.
+- Calculate how long deliveries usually took.
+- Compare customer ratings for orders that arrived late and those that arrived on time or early.
+- See which Brazilian states had more delivery delays.
+- Check how delivery delays changed from month to month.
+- Present the results in a clear and easy-to-understand dashboard.
+- Suggest possible improvements based on what I found.
 
 ## 3. Data preparation & methodology
 
-The project followed these main steps:
+I worked through the project step by step.
 
-**1. Data exploration**
-- Loaded and inspected the nine CSV datasets.
-- Reviewed dataset dimensions, data types, missing values and duplicate records.
+**1. Exploring the data**
 
-**2. Data cleaning & preparation**
-- Identified and assessed missing values and duplicate records.
-- Converted date columns into appropriate datetime formats.
-- Selected valid delivered orders for delivery calculations.
-- Excluded records with missing required delivery timestamps.
-- Aggregated customer reviews at order level before joining them to delivery data.
+- Loaded the nine CSV files provided in the dataset.
+- Checked how many rows and columns each file contained.
+- Looked at the column names and data types.
+- Checked for missing information and duplicate records.
 
-**3. SQL analysis**
-- Loaded datasets into DuckDB.
-- Used SQL queries, filtering, aggregations and joins.
-- Analysed order statuses, delivery performance, customer reviews, monthly trends and regional differences.
+**2. Cleaning and preparing the data**
 
-**4. Data visualisation**
-- Created interactive charts using Plotly.
-- Developed an interactive dashboard to present the main findings.
+- Checked which values were missing and where they appeared.
+- Looked for duplicate records and considered whether they could affect the analysis.
+- Changed date columns into the correct date format so I could calculate delivery times.
+- Selected delivered orders with the dates needed for the analysis.
+- Left out orders with missing delivery dates when calculating delivery performance, without deleting them from the original data.
+- Combined customer reviews with delivery information. Before joining the tables, I grouped reviews by order to avoid counting the same order more than once.
 
-**5. Business interpretation**
-- Identified relevant patterns and performance differences.
-- Developed recommendations based on the results.
+**3. Analysing the data with SQL**
+
+- Loaded the datasets into DuckDB so I could work with them using SQL.
+- Wrote queries to filter, group and combine information from different tables.
+- Analysed order statuses, delivery times, customer ratings, monthly results and differences between Brazilian states.
+
+**4. Creating charts and the dashboard**
+
+- Used Python and pandas to work with the data.
+- Created charts with Plotly to make the results easier to understand.
+- Built an interactive dashboard bringing together the main figures and findings.
+
+**5. Looking at the results**
+
+- Compared delivery times with customer ratings.
+- Looked for months and regions with more delivery delays.
+- Identified the most interesting results and thought about what they could mean for the business.
 
 ## 4. Key findings
+
+Here are the main figures from the analysis:
 
 | Indicator | Result |
 |---|---:|
@@ -57,42 +77,54 @@ The project followed these main steps:
 | Average review — on time/early | 4.29 / 5 |
 | Average review — late | 2.57 / 5 |
 
-**Main finding:** Orders delivered late received considerably lower average review scores than orders delivered on time or early, with a difference of 1.72 points.
+**The main finding:** Orders that arrived late received much lower average customer ratings than orders that arrived on time or earlier than expected. The difference was 1.72 points.
 
 **Other findings:**
-- Late delivery rates varied considerably across Brazilian states.
-- Monthly delivery performance showed significant fluctuations, with some periods experiencing higher delay rates.
+
+- Delivery delays were not the same across all Brazilian states. Some states had considerably higher late delivery rates than others.
+- The percentage of late deliveries also changed from month to month, with some periods showing noticeable increases.
 
 ## 5. Conclusions
 
-The analysis highlights three main conclusions:
+After analysing the data, I reached three main conclusions:
 
-1. **Delivery performance:** Most analysed orders arrived on time or earlier than estimated, but a proportion still experienced delays.
-2. **Customer satisfaction:** Late deliveries were strongly associated with lower customer review scores.
-3. **Operational performance:** Regional and monthly differences highlight potential areas for further investigation and improvement.
+1. **Most orders arrived on time:** 91.89% of the analysed deliveries arrived on or before the estimated date.
+2. **Late deliveries had lower ratings:** orders that arrived late received an average rating of 2.57 out of 5, compared with 4.29 for orders delivered on time or early.
+3. **Some areas and months had more problems:** delivery performance varied between Brazilian states and across different months.
 
 ### Overall conclusion
 
-Delivery performance appears to be an important factor associated with customer satisfaction. Improving delivery reliability and monitoring operational performance could help enhance the overall customer experience.
+The results show a clear connection between delivery delays and customer satisfaction. Orders that arrived late tended to receive lower customer ratings.
 
-However, the analysis identifies associations rather than proving causation.
+This suggests that delivery times are an important part of the shopping experience and that keeping track of delays could help an online business understand where improvements are needed.
+
+However, this analysis does not prove that late deliveries are the only reason for lower customer ratings. Other factors could also influence the customer experience.
 
 ## 6. Business recommendations
 
-Based on the findings, the following actions are proposed:
+Based on what I found, I would suggest the following:
 
-- **Regional monitoring:** Investigate states with higher late delivery rates.
-- **Delivery planning:** Review months with unusually high delay rates to identify potential bottlenecks.
-- **Customer experience:** Monitor customer reviews to detect recurring delivery issues.
-- **Performance tracking:** Regularly compare estimated and actual delivery dates.
+- **Check the areas with more delays:** take a closer look at the Brazilian states with the highest late delivery rates.
+- **Look at the months with more delays:** investigate what might have happened during periods when delivery performance was worse.
+- **Pay attention to customer reviews:** use customer feedback to understand what problems people experienced with their deliveries.
+- **Keep track of delivery times:** regularly compare estimated and actual delivery dates to spot problems earlier.
 
-These are proposed recommendations, not actions confirmed to have been implemented by Olist.
+These are my own suggestions based on the results. They are not actions that Olist has confirmed implementing.
 
 ## 7. Tools & technologies
 
-**Python · pandas · SQL · DuckDB · Plotly · Google Colab · GitHub · GitHub Pages**
+These are the tools I used throughout the project:
+
+- **Python & pandas:** to explore, clean and work with the data.
+- **SQL & DuckDB:** to search, filter and combine information from different tables.
+- **Plotly:** to create interactive charts.
+- **Google Colab:** to write and run my Python code.
+- **GitHub:** to store and organise the project.
+- **GitHub Pages:** to publish the dashboard online.
 
 ## 8. Project structure
+
+The repository is organised into the following folders and files:
 
 ```text
 olist-ecommerce-business-analysis/
@@ -115,11 +147,9 @@ olist-ecommerce-business-analysis/
 
 **Dataset:** [Olist Brazilian E-Commerce Public Dataset — Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
-- Public historical data covering 2016–2018.
-- Results describe historical patterns, not Olist's current performance.
-- Findings are observational and do not establish causation.
-- Orders with missing required delivery timestamps were excluded from delivery calculations.
-- The available data does not contain all the cost information needed to calculate true net profit or profit margins.
+A few important things to keep in mind:
 
-
-
+- The dataset contains historical information from 2016 to 2018. It does not show Olist's current performance.
+- Some orders had missing delivery dates, so they were not included in the delivery calculations.
+- The results show a connection between delivery delays and customer ratings, but they do not prove that delays directly caused lower ratings.
+- The dataset does not include all the cost information needed to calculate actual net profit or profit margins.
