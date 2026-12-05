@@ -3,7 +3,7 @@
 
 **Personal Data Analyst Portfolio Project · E-commerce · 2016–2018**
 
-[**Explore the Interactive Dashboard →**](https://martabelmonteandres-bit.github.io/olist-ecommerce-business-analysis/dashboard/)
+[**Explore the Interactive Dashboard →**](https://martabelmonteandres-bit.github.io/olist-ecommerce-business-analysis/)
 
 ## 1. Introduction
 
