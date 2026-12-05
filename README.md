@@ -121,6 +121,5 @@ olist-ecommerce-business-analysis/
 - Orders with missing required delivery timestamps were excluded from delivery calculations.
 - The available data does not contain all the cost information needed to calculate true net profit or profit margins.
 
----
 
-**Independent Data Analyst Portfolio Project · E-commerce Analytics**
+
