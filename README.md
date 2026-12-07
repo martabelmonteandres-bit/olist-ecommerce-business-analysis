@@ -155,3 +155,10 @@ A few important things to keep in mind:
 - Some orders had missing delivery dates, so they were not included in the delivery calculations.
 - The results show a connection between delivery delays and customer ratings, but they do not prove that delays directly caused lower ratings.
 - The dataset does not include all the cost information needed to calculate actual net profit or profit margins.
+
+
+## 10. Use of AI
+
+I used AI tools throughout this project to support my learning, improve my code, explore different approaches and solve technical issues.
+
+It was a useful tool during the development of the project, helping me work more efficiently and build my data analysis skills.
